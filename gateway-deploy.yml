@@ -9,7 +9,7 @@ spec:
   replicas: 1
   selector:
     matchLabels:
-      app: gateway
+      app: gateway 
       type: microservice
   template: 
     metadata:
